@@ -1,7 +1,7 @@
 #####################################
 # Use the official Node.js image
 #####################################
-FROM node:lts-alpine
+FROM node:22-alpine
 
 RUN apk update --no-cache && \
     apk upgrade --no-cache && \
